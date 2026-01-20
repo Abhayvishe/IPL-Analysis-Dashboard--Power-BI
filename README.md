@@ -105,9 +105,13 @@ It is designed with a **business-first mindset**, focusing on performance tracki
 
 ---
 
+
 ## 👤 Author
 **Abhay Vishe**  
 Aspiring Data Analyst | Power BI | SQL | Python  
+
+📎 GitHub: https://github.com/Abhayvishe  
+📎 LinkedIn: https://www.linkedin.com/in/abhay-vishe
 
 
 ---
